@@ -28,7 +28,7 @@ class SpeechRecognizerManager(
                 override fun onRmsChanged(rmsdB: Float) {}
                 override fun onBufferReceived(buffer: ByteArray?) {}
                 override fun onEndOfSpeech() = onListeningEnded()
-                override fun onError(error: Int) = onError(error)
+                override fun onError(error: Int) = this@SpeechRecognizerManager.onError(error)
                 override fun onResults(results: Bundle?) {
                     val text = results
                         ?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
