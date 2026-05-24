@@ -29,7 +29,7 @@
         android:contentDescription="@string/mic_button_description"
         android:src="@drawable/ic_mic"
         app:backgroundTint="@color/mic_button"
-        app:fabSize="large"
+        app:fabCustomSize="72dp"
         app:tint="@color/mic_icon"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
