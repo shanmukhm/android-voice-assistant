@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#121212</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="mic_button">#BB86FC</color>
+    <color name="mic_icon">#FFFFFF</color>
+</resources>
